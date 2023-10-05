@@ -1,1 +1,1 @@
-qq
+Tijdens het testen kwam ik er achter dat advanced layout 2 het niet meer deed. Ik wilde namelijk eerst voor elk aparte layout de elementen id's geven. Dit bleek onnodig dus want ik kon gewoon '#basic-layout-1 header' gebruiken. Ik wilde dit terugdraaien, maar vervolgens deed hij het dus niet meer. Bleek ik de verkeerde id weggehaald te hebben. Ik heb dit uiteindelijk weer opgelost en elke layout werkt. Alleen op een browser worden sommige layouts heel erg gestretched, ze werken het beste op een staand scherm.
