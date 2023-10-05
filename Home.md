@@ -5,5 +5,5 @@
 [🧩 Integreren](https://github.com/gitazeinstra/the-client-website/wiki/%F0%9F%A7%A9-Integreren)\
 [🧪 Testen](https://github.com/gitazeinstra/the-client-website/wiki/%F0%9F%A7%AA-Testen)
 
-**Link naar de layouts:**\
+**Link naar de layouts**\
 [gitazeinstra.github.io/layout-in-css/](https://gitazeinstra.github.io/layout-in-css/)
